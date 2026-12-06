@@ -1,0 +1,6 @@
+{
+  "name": "Buchatelier 3D",
+  "description": "Interaktives 3D-Buch-Studio mit realistischer Umblätter-Physik, PBR-Einbänden und eigenem Text-zu-Buch-Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
